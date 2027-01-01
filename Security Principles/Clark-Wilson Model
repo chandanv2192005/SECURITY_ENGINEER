@@ -1,0 +1,19 @@
+The Clark-Wilson Model also aims to achieve integrity by using the following concepts:
+
+Constrained Data Item (CDI) : This refers to the data type whose integrity we want to preserve.
+Unconstrained Data Item (UDI) : This refers to all data types beyond CDI, such as user and system input.
+Transformation Procedures (TPs) : These procedures are programmed operations, such as read and write, and should maintain the integrity of CDIs.
+Integrity Verification Procedures (IVPs) : These procedures check and ensure the validity of CDIs.
+The table below compares the three models side by side.
+
+Model	Protects	Core rules	Short form	Everyday example
+Bell-LaPadula	Confidentiality	No read up, no write down	Write up, read down	A soldier with Secret clearance cannot read a Top Secret file
+Biba	Integrity	No read down, no write up	Read up, write down	A news editor publishes only from verified sources, never from rumors
+Clark-Wilson	Integrity	Protected data (CDIs) changes only through approved procedures (TPs) and is checked by IVPs	Only approved procedures change protected data	A bank teller changes balances only through the bank's transaction software
+We covered only three security models. The reader can explore many additional security models. Examples include:
+
+Brewer and Nash model
+Goguen-Meseguer model
+Sutherland model
+Graham-Denning model
+Harrison-Ruzzo-Ullman model

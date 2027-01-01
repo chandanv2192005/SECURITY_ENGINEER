@@ -1,0 +1,5 @@
+We have learned that the security triad is represented by Confidentiality, Integrity, and Availability (CIA). One might ask, how can we create a system that ensures one or more security functions? The answer would be in using security models. In this task, we will introduce three foundational security models:
+
+Bell-LaPadula Model
+The Biba Integrity Model
+The Clark-Wilson Model

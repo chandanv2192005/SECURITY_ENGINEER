@@ -1,0 +1,9 @@
+The concept: Used over 2,000 years ago, the Caesar cipher is a substitution cipher: it keeps every letter in its original spot, and replaces it with another letter a fixed number of steps down the alphabet (wrapping from Z back to A).
+
+Right shift of 3 (TryHackMe's example): A → D, B → E, C → F... so TRY HACK ME turns into WUB KDFN PH (Y wraps around past Z to become B).
+Decrypting just shifts in the opposite direction (left by 3) to recover TRY HACK ME.
+Caesar cipher with a left shift of 3. Source: Wikimedia Commons - Wikimedia.org
+
+Look closely at the diagram above: it shows a left shift of 3 (D → A, E → B, F → C, wrapping A, B, C around to X, Y, Z). Think of it as decrypting TryHackMe's right-shift-3 message—follow the arrows from the top row down to shift back left (D returns to A), or reverse the arrows bottom-to-top to shift right (A becomes D).
+
+The analogy: Picture a two-ring number lock dial (except with letters A–Z). Turn the inner ring 3 clicks over, and every letter lines up with a new partner. Anyone who knows "3 clicks" unlocks your message; anyone who doesn't only has to test the other clicks.

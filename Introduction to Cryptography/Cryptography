@@ -1,0 +1,1 @@
+Cryptography is essentially the science of turning readable text (plaintext) into scrambled gibberish (ciphertext) using a secret rule (key), so only someone with the right key can turn it back. This task introduces the two classic building blocks behind older ciphers—and shows why big key size alone doesn't make an encryption scheme safe.
